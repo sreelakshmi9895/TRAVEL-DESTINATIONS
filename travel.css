@@ -1,0 +1,65 @@
+#storage4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* spacing between cards */
+}
+
+#foodline {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+#foodline img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Overlay hidden by default */
+#foodline .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5); /* dark overlay */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 15px;
+}
+
+/* Show overlay on hover */
+#foodline:hover .overlay {
+  opacity: 1;
+}
+
+/* Zoom effect on hover */
+#foodline:hover img {
+  transform: scale(1.1);
+}
+
+#foodline .overlay h5 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+footer {
+  background-color: darkkhaki;
+}
+
+footer a:hover {
+  color: orange ; 
+}
+
+
